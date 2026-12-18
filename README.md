@@ -1,43 +1,66 @@
-# Marcos Francisco
+<img src="./assets/signal.svg" width="100%" alt="Marcos Francisco · Backend Software Engineer · @marcollas" />
 
-**Backend Software Engineer** · Brazil · [LinkedIn](https://www.linkedin.com/in/marcosfranciscosilva/)
+<p align="right"><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/marcollas/marcollas/blob/main/README.pt-BR.md">Português (BR)</a></p>
 
-I build transactional systems with **Java and Spring Boot** and machine learning APIs with **Python and FastAPI**. I hold a bachelor’s degree in Information Systems.
+## Hi, I'm Marcos 👋
 
-## Doceria Formiga
+I'm a backend engineer from **Pará, Brazil**, with a degree in Information Systems. I build sales and inventory systems with **Java and Spring Boot** and machine learning APIs with **Python and FastAPI**.
 
-`Java` `Spring Boot` `PostgreSQL` `Flyway` `JUnit`
+I spent two years teaching computer skills in a digital inclusion program. I still enjoy breaking down how software works, so I’ve included a closer look at two projects below.
 
-I built a point-of-sale and inventory system for a local bakery. Each checkout saves the sale, updates stock and records a cash ledger entry in one database transaction.
+[Let's connect on LinkedIn ↗](https://www.linkedin.com/in/marcosfranciscosilva/)
 
-**What happens when two cashiers each try to sell six of the last ten units?** An integration test starts both checkouts together and verifies that only one succeeds, four units remain and the ledger contains a single entry.
+<p align="center">
+  <img src="./assets/java.svg" width="76" alt="Java" />
+  <img src="./assets/spring.svg" width="76" alt="Spring" />
+  <img src="./assets/postgresql.svg" width="76" alt="PostgreSQL" />
+  <img src="./assets/python.svg" width="76" alt="Python" />
+  <img src="./assets/fastapi.svg" width="76" alt="FastAPI" />
+  <img src="./assets/tensorflow.svg" width="76" alt="TensorFlow" />
+  <img src="./assets/docker.svg" width="76" alt="Docker" />
+  <img src="./assets/git.svg" width="76" alt="Git" />
+</p>
+
+## Selected projects
+
+### <img src="./assets/checkout.svg" width="24" alt="" /> &nbsp;Doceria Formiga
+
+I built a point-of-sale system for a local bakery. Every checkout records the sale, updates inventory and adds a cash ledger entry in a single PostgreSQL transaction.
 
 <details>
-<summary>How checkout handles concurrent sales and failures</summary>
+<summary><b>What if two cashiers each try to sell six of the last ten items?</b></summary>
 
-The service groups cart items by barcode before checking availability. It then locks the product rows in barcode order. This keeps two checkouts from selling the same units and reduces the risk of deadlocks when their carts list products in different orders.
+The checkout service groups items by barcode and locks product rows in a consistent order. The second checkout then reads the updated stock level. A fixed locking order also reduces the risk of deadlocks when carts contain the same products in different orders.
 
-To test rollback, I simulate a ledger failure at the last step of checkout. The test checks PostgreSQL for the original stock balance and movement history, with no new sale, line items or ledger entry.
+A JUnit integration test starts both sales together and checks three outcomes.
+
+- Exactly one sale succeeds.
+- Four units remain in stock.
+- The cash ledger contains one entry.
+
+A separate test simulates a ledger failure and checks that PostgreSQL rolls back the sale, stock changes and inventory history.
 
 </details>
 
-## GunshotAI
+### <img src="./assets/audio.svg" width="24" alt="" /> &nbsp;GunshotAI
 
-`Python` `FastAPI` `TensorFlow` `Next.js` `Docker Compose`
-
-For my capstone project, I built a REST API that analyzes recordings for possible gunshots. The web interface uses a task ID to track progress, retrieve the model’s prediction and display audio features alongside it.
+For my capstone project, I built an API that analyzes audio recordings for possible gunshots. The Next.js interface displays the TensorFlow model’s prediction alongside a spectrogram. This project inspired the **M**-shaped sound wave at the top of my profile.
 
 <details>
-<summary>How the API separates upload, processing and results</summary>
+<summary><b>How does a recording get from the browser to the model and back?</b></summary>
 
-| Request | What the client gets |
+The FastAPI service validates the upload and returns a task ID. The interface uses the same ID to track progress and retrieve the result.
+
+| Request | Response |
 | --- | --- |
-| `POST /api/upload` | A task ID after the server validates the recording |
-| `GET /api/status/{task_id}` | The current processing state and progress |
-| `GET /api/results/{result_id}` | The prediction, score and available charts |
+| `POST /api/upload` | Task ID |
+| `GET /api/status/{task_id}` | Processing state and progress |
+| `GET /api/results/{result_id}` | Prediction, score and available charts |
 
-The task ID doubles as the result ID. If chart generation fails, the service can still return a prediction. If inference raises an exception, the task enters the failed state.
-
-The API test generates a WAV tone, uploads it, polls for completion and checks the result fields. This tests the request flow. Measuring classification accuracy requires labeled recordings.
+If chart generation fails, inference can still run. If inference raises an exception, the task reports a failure. An API test uses a synthetic WAV tone to check the request flow. Measuring classification accuracy requires labeled recordings.
 
 </details>
+
+---
+
+**Hiring for a backend role or curious about a project?** [Get in touch ↗](https://www.linkedin.com/in/marcosfranciscosilva/)
