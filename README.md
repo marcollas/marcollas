@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ola-marte.png">
-  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan ergue um papel em Marte. Meu nome se desfaz em partículas e reaparece quando termina a digitação do código Java.">
+  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan pisca e move um papel sob estrelas cadentes. Um astronauta flutua entre as letras, se desfaz em partículas e reaparece com o meu nome.">
 </picture>
 
 Sou o Marcos, paraense e formado em Sistemas de Informação. Durante a graduação, dei aulas de informática por dois anos num projeto de inclusão digital.
