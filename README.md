@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ola-marte.png">
-  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan pisca e move um papel sob estrelas cadentes. Um astronauta flutua entre as letras, se desfaz em partículas e reaparece com o meu nome.">
+  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! A Millennium Falcon foge de três caças TIE. R2-D2 e C-3PO passam atrás do Dr. Manhattan enquanto meu nome se desfaz em partículas.">
 </picture>
 
 Sou o Marcos, paraense e formado em Sistemas de Informação. Durante a graduação, dei aulas de informática por dois anos num projeto de inclusão digital.
