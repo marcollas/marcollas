@@ -1,19 +1,16 @@
-<img src="./assets/signal.svg" width="100%" alt="Marcos Francisco · Engenheiro de Software · @marcollas" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ola-marte.png">
+  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan forma meu nome com poeira estelar.">
+</picture>
 
 Sou o Marcos, paraense e formado em Sistemas de Informação. Durante a graduação, dei aulas de informática por dois anos num projeto de inclusão digital.
 
-Hoje meu foco é o **back-end**. Uso Java no sistema que estou desenvolvendo para uma confeitaria e Python para analisar gravações de áudio.
+Meu foco é o **back-end**. Uso **Java** para cuidar do estoque e das vendas de uma confeitaria e **Python** para analisar gravações de áudio.
 
-<p align="center">
-  <img src="./assets/java.svg" width="66" alt="Java" />
-  <img src="./assets/spring.svg" width="66" alt="Spring" />
-  <img src="./assets/postgresql.svg" width="66" alt="PostgreSQL" />
-  <img src="./assets/python.svg" width="66" alt="Python" />
-  <img src="./assets/fastapi.svg" width="66" alt="FastAPI" />
-  <img src="./assets/tensorflow.svg" width="66" alt="TensorFlow" />
-  <img src="./assets/docker.svg" width="66" alt="Docker" />
-  <img src="./assets/git.svg" width="66" alt="Git" />
-</p>
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/planetas-mobile.svg">
+  <img src="./assets/planetas.svg" width="100%" alt="Tecnologias que uso — Java, Spring, PostgreSQL, Python, FastAPI, TensorFlow, Docker e Git.">
+</picture>
 
 ### <img src="./assets/checkout.svg" width="22" alt="" /> &nbsp;Doceria Formiga
 
@@ -32,7 +29,7 @@ Com o Spring Boot, mantive a venda, a baixa no estoque e o lançamento no caixa 
 
 ### <img src="./assets/audio.svg" width="22" alt="" /> &nbsp;GunshotAI
 
-A onda azul lá em cima é uma referência ao meu TCC. Desenvolvi uma API em Python com FastAPI para identificar possíveis disparos em gravações de áudio. Na tela, dá pra ouvir o trecho e ver o espectrograma ao lado da classificação do modelo.
+No meu TCC, desenvolvi uma API em Python com FastAPI para identificar possíveis disparos em gravações de áudio. Na tela, dá pra ouvir o trecho e ver o espectrograma ao lado da classificação do modelo.
 
 <details>
 <summary>Como testei a API com meio segundo de áudio</summary>
