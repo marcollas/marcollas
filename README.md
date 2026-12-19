@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ola-marte.png">
-  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan forma meu nome com poeira estelar.">
+  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — Olá, Marte! Dr. Manhattan sentado em Marte sob estrelas cadentes. Meu nome ganha cor quando termina a digitação do código Java.">
 </picture>
 
 Sou o Marcos, paraense e formado em Sistemas de Informação. Durante a graduação, dei aulas de informática por dois anos num projeto de inclusão digital.
