@@ -2,4 +2,3 @@
 
 <p><a href="https://dev.java"><img src="./arte/java.webp" width="100" alt="Java" title="Java"></a><a href="https://spring.io"><img src="./arte/spring.webp" width="100" alt="Spring" title="Spring"></a><a href="https://www.postgresql.org"><img src="./arte/postgresql.webp" width="100" alt="PostgreSQL" title="PostgreSQL"></a><a href="https://www.python.org"><img src="./arte/python.webp" width="100" alt="Python" title="Python"></a><a href="https://fastapi.tiangolo.com"><img src="./arte/fastapi.webp" width="100" alt="FastAPI" title="FastAPI"></a><a href="https://www.tensorflow.org"><img src="./arte/tensorflow.webp" width="100" alt="TensorFlow" title="TensorFlow"></a><a href="https://www.docker.com"><img src="./arte/docker.webp" width="100" alt="Docker" title="Docker"></a><a href="https://git-scm.com"><img src="./arte/git.webp" width="100" alt="Git" title="Git"></a></p>
 
-Back-end em Java e Python. [LinkedIn](https://www.linkedin.com/in/marcosfranciscosilva/)
