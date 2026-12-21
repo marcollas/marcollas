@@ -1,45 +1,5 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ola-marte.png">
-  <img src="./assets/ola-marte.gif" width="100%" alt="Marcos Francisco — A Millennium Falcon foge de três caças TIE. Em Marte, R2-D2 projeta System.out.println(&quot;marcollas&quot;) ao lado do Dr. Manhattan enquanto meu nome se desfaz em partículas.">
-</picture>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./arte/marcollas-parado.webp"><img src="./arte/marcollas.webp" width="100%" align="top" alt="marcollas, em papel recortado roxo. Um programador de regata, bermuda preta e chinelo caminha ouvindo música."></picture><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./arte/cabeca-celular-parado.webp"><source media="(max-width: 600px)" srcset="./arte/cabeca-celular.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./arte/cabeca-parado.webp"><img src="./arte/cabeca.webp" width="100%" align="top" alt="Terminal de papel recortado, com o fone do programador plugado nele. O comando ps cabeça lista as vozes. Enciclopédia: recitando as ferramentas aí embaixo. Percepção: de olho na linha 42. Empatia: explicando com calma pro compilador. Lógica: remontando tudo, sobrou um parafuso. Meia-luz: desconfiada, rodou de primeira. Conceituação: já inventando outro projeto. No comando kill conceituação, a Volição responde: tentei, a ideia é boa mesmo."></picture></p>
 
-Sou o Marcos, paraense e formado em Sistemas de Informação. Durante a graduação, dei aulas de informática por dois anos num projeto de inclusão digital.
+<p><a href="https://dev.java"><img src="./arte/java.webp" width="100" alt="Java" title="Java"></a><a href="https://spring.io"><img src="./arte/spring.webp" width="100" alt="Spring" title="Spring"></a><a href="https://www.postgresql.org"><img src="./arte/postgresql.webp" width="100" alt="PostgreSQL" title="PostgreSQL"></a><a href="https://www.python.org"><img src="./arte/python.webp" width="100" alt="Python" title="Python"></a><a href="https://fastapi.tiangolo.com"><img src="./arte/fastapi.webp" width="100" alt="FastAPI" title="FastAPI"></a><a href="https://www.tensorflow.org"><img src="./arte/tensorflow.webp" width="100" alt="TensorFlow" title="TensorFlow"></a><a href="https://www.docker.com"><img src="./arte/docker.webp" width="100" alt="Docker" title="Docker"></a><a href="https://git-scm.com"><img src="./arte/git.webp" width="100" alt="Git" title="Git"></a></p>
 
-Meu foco é o **back-end**. Uso **Java** para cuidar do estoque e das vendas de uma confeitaria e **Python** para analisar gravações de áudio.
-
-<picture>
-  <source media="(max-width: 760px)" srcset="./assets/planetas-mobile.svg">
-  <img src="./assets/planetas.svg" width="100%" alt="Tecnologias que uso — Java, Spring, PostgreSQL, Python, FastAPI, TensorFlow, Docker e Git.">
-</picture>
-
-### <img src="./assets/checkout.svg" width="22" alt="" /> &nbsp;Doceria Formiga
-
-A primeira versão rodava no terminal. Eu cadastrava os produtos pelo código de barras e registrava o que entrava e saía do estoque. Quando acrescentei as vendas, apareceu um problema de concorrência.
-
-Escrevi um teste com **dez brigadeiros no estoque e dois pedidos de seis**. Os dois começam ao mesmo tempo. Só um pode ser concluído, com quatro brigadeiros sobrando e uma única entrada no caixa.
-
-<details>
-<summary>Como tratei a concorrência no PostgreSQL</summary>
-
-No serviço de vendas, agrupo os itens por código de barras e bloqueio as linhas dos produtos sempre na mesma ordem. Quando a segunda venda consegue o bloqueio, ela já encontra o saldo atualizado.
-
-Com o Spring Boot, mantive a venda, a baixa no estoque e o lançamento no caixa na mesma transação. Em outro teste, simulo uma falha no caixa e confiro se o estoque voltou ao saldo anterior e se o banco desfez os registros da venda.
-
-</details>
-
-### <img src="./assets/audio.svg" width="22" alt="" /> &nbsp;GunshotAI
-
-No meu TCC, desenvolvi uma API em Python com FastAPI para identificar possíveis disparos em gravações de áudio. Na tela, dá pra ouvir o trecho e ver o espectrograma ao lado da classificação do modelo.
-
-<details>
-<summary>Como testei a API com meio segundo de áudio</summary>
-
-O teste gera um tom de 523,25 Hz, envia o áudio em formato WAV, acompanha o processamento pelo ID da tarefa e confere os campos do resultado.
-
-Assim, consigo testar esse fluxo sem depender de uma gravação externa. Para avaliar se o modelo acertou a classificação, preciso de áudios rotulados.
-
-</details>
-
----
-
-[Marcos Francisco no LinkedIn](https://www.linkedin.com/in/marcosfranciscosilva/)
+Back-end em Java e Python. [LinkedIn](https://www.linkedin.com/in/marcosfranciscosilva/)
